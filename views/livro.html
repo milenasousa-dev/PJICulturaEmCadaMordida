@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Livro - Cultura em Cada Mordida</title>
+    <style>
+        html, body {
+            margin: 0; 
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #fdfaf6;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background-color: #fff;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        header h1 {
+            color: #b23a48;
+            font-size: 26px;
+            margin: 0;
+            font-family: 'Merriweather', serif;
+        }
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #256482;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #b23a48;
+        }
+
+        /* Conteúdo principal */
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        main h2 {
+            color: #256482;
+            font-family: 'Merriweather', serif;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        main p {
+            font-size: 16px;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        main a {
+            display: inline-block;
+            background-color: #b23a48;
+            color: #fff;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+        }
+        main a:hover {
+            background-color: #8a2e37;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+                gap: 12px;
+            }
+
+            main {
+                margin: 20px 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cultura em<br> Cada Mordida</h1>
+    <nav>
+        <a href="/">Início</a>
+        <a href="povos">Povos</a>
+        <a href="receitas">Receitas</a>
+        <a href="sobre">Sobre</a>
+        <a href="livro">Livro</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Livro em PDF</h2>
+    <p>Você pode baixar o nosso livro com todas as receitas e informações clicando no link abaixo:</p>
+    <a href="https://drive.google.com/file/d/1rUEYyjIVWXW-tduk2-yv1qf1gYSY78Vo/view?usp=sharing" target="_blank">Clique aqui para baixar o livro</a>
+</main>
+
+</body>
+</html>

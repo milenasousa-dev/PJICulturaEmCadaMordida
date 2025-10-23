@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <title>Cultura em Cada Mordida</title>
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                height: 100%;
+                overflow: hidden;
+                font-family: 'Arial', sans-serif;
+            }
+
+            body {
+                background-image: url('/imagem/fig.png');
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+            header {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                padding: 15px 40px;
+                background-color: #fff;
+                position: sticky;
+                top: 0;
+                box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+                z-index: 1000;
+            }
+            header h1 {
+                color: #b23a48;
+                font-size: 26px;
+                margin: 0;
+                font-family: 'Merriweather',
+                    serif;
+            }
+
+
+            nav a {
+                margin-left: 20px;
+                text-decoration: none;
+                color: #256482;
+                font-weight: bold;
+                position: relative;
+                transition: color 0.3s ease;
+            }
+
+
+
+            nav a:hover {
+                color: #c44b3f;
+            }
+
+
+
+            main {
+                text-align: center;
+                padding: 50px 20px;
+                background: url('onda.png') no-repeat bottom center;
+                background-size: cover;
+            }
+
+            main h2,
+            main p,
+            main .botao{
+                position: relative;
+                top: -70px; /* Sobe o texto */
+            }
+
+            h2 {
+                font-size: 65px;
+                color: #256482;
+                margin-bottom: 10px;
+            }
+
+            p {
+                font-size: 18px;
+                color: #444;
+                max-width: 600px;
+                margin: 0 auto 30px auto;
+            }
+
+            .botao {
+                background-color: #c44b3f;
+                color: white;
+                padding: 12px 25px;
+                font-size: 16px;
+                border: none;
+                border-radius: 8px;
+                cursor: pointer;
+                text-decoration: none;
+                transition: background-color 0.3s ease;
+            }
+
+            .botao:hover {
+                background-color: #a8352c;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>Cultura em<br> Cada Mordida</h1>
+            <nav>
+                <a href="/">Início</a>
+                <a href="povos">Povos</a>
+                <a href="receitas">Receitas</a>
+                <a href="sobre">Sobre</a>
+                <a href="livro">Livro</a>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Cultura em <br> Cada Mordida</h2>
+            <p>Promovemos a conscientização cultural e ambiental através de pratos tradicionais dos povos da Oceania. Descubra suas culturas, histórias e paisagens únicas.</p>
+            <a class="botao" href="receitas">Ver Receitas</a>
+        </main>
+    </body>
+</html>
